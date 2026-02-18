@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Engenheiro de Software | Portfólio</title>
+  </head>
+  <body>
+    <div class="particulas"></div>
+
+    <nav class="navegacao">
+      <ul class="menu">
+        <li>
+          <a href="#inicio" class="menu-link">Início</a>
+        </li>
+        <li>
+          <a href="#sobre" class="menu-link">Sobre</a>
+        </li>
+        <li>
+          <a href="#projetos" class="menu-link">Projetos</a>
+        </li>
+        <li>
+          <a href="#contato" class="menu-link">Contato</a>
+        </li>
+      </ul>
+    </nav>
+
+    <main id="inicio" class="cabecalho">
+      <img
+        src="/img/FT DE PERFIL.jpg"
+        alt="Foto de João Vítor"
+        class="foto-perfil"
+      />
+      <h1>João Vítor</h1>
+      <p class="sub-titulo">Engenheiro de Software</p>
+      <p class="sub-sub-titulo">Desenvolvedor Full Stack</p>
+      <div class="tech-icons">
+        <img
+          src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+          alt="HTML"
+        />
+        <img
+          src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+          alt="CSS"
+        />
+        <img
+          src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+          alt="JavaScript"
+        />
+        <img
+          src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+          alt="React"
+        />
+        <img
+          src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+          alt="Node.js"
+        />
+        <img
+          src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+          alt="Python"
+        />
+      </div>
+    </main>
+
+    <section id="sobre" class="sobre">
+      <h2 class="sobre-titulo">Sobre Mim</h2>
+      <div class="sobre-caixa">
+        <p class="sobre-paragrafo">
+          Olá! Meu nome é João Vítor sou um engenheiro de software apaixonado
+          por tecnologia e determinado a criar soluções de software eficientes.
+          Com experiência em desenvolvimento web, mobile, frontend e backend,
+          estou sempre buscando aprender novas tecnologias e aprimorar minhas
+          habilidades. Meu objetivo é contribuir para projetos que façam a
+          diferença na vida das pessoas.
+        </p>
+      </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+      <h2 class="projetos-titulo">Meus Projetos</h2>
+      <div class="projetos-caixa">
+        <div class="projeto-card">
+          <img src="/img/projeto1.png" alt="Projeto 1" class="projeto-imagem" />
+          <div class="caixa-textos-projeto">
+            <h3 class="info-projeto">Site de loja de carros</h3>
+            <p class="paragrafo-projeto">
+              Site de loja de carros moderno bem otimizado com animações simples
+            </p>
+          </div>
+        </div>
+
+        <div class="projeto-card">
+          <img src="/img/projeto2.png" alt="Projeto 2" class="projeto-imagem" />
+          <div class="caixa-textos-projeto">
+            <h3 class="info-projeto">Site de pagina de viagens</h3>
+            <p class="paragrafo-projeto">
+              Uma pagina com roteiros de viagens interativo bem otimizada
+            </p>
+          </div>
+        </div>
+
+        <div class="projeto-card">
+          <img src="/img/projeto3.png" alt="Projeto 3" class="projeto-imagem" />
+          <div class="caixa-textos-projeto">
+            <h3 class="info-projeto">Site de pagina de passeios turisticos</h3>
+            <p class="paragrafo-projeto">
+              Site completo de gerenciamento de turistas em todos os lugares do
+              mundo bem facil e pratico
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="contatos">
+      <h2 class="contatos-titulo">Entre em Contato</h2>
+      <form
+        class="formulario-contato"
+        id="formulario"
+        onsubmit="enviarWhats(event)"
+      >
+        <div classe="groupo-form">
+          <input placeholder="Nome" class="campo-form" id="nome" />
+        </div>
+        <div classe="grupo-form">
+          <textarea
+            placeholder="Digite sua Mensagem"
+            class="campo-form"
+            rows="3"
+            id="mensagem"
+          ></textarea>
+        </div>
+
+        <button type="submit" class="botao-form">Enviar WhatsApp</button>
+      </form>
+    </section>
+    <hr class="linha-footer">
+
+<footer class="footer">
+
+    <div class="footer-icons">
+        <a href="https://github.com/JoaoVitorArantesGomes" target="_blank">
+            <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/jo%C3%A3ov%C3%ADtorarantes/" target="_blank">
+            <i class="fa-brands fa-linkedin"></i>
+        </a>
+
+        <a href="https://www.instagram.com/jvarants_07/" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a  href="https://mail.google.com/mail/?view=cm&fs=1&to=jvarantes921@gmail.com" target="_blank">
+            <i class="fa-solid fa-envelope"></i>
+        </a>
+    </div>
+
+</footer>
+
+    <script>
+      function enviarWhats(event) {
+        event.preventDefault();
+        const nome = document.getElementById("nome").value;
+        const mensagem = document.getElementById("mensagem").value;
+        const telefone = "5561991684637";
+
+        const texto = `Olá, meu nome é ${nome} e minha mensagem é: ${mensagem}`;
+        const msgFormatada = encodeURIComponent(texto);
+        const url = `https://wa.me/${telefone}?text=${msgFormatada}`;
+        window.open(url, "_blank");
+      }
+    </script>
+  </body>
+</html>

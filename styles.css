@@ -180,6 +180,22 @@ h1 {
   line-height: 1.25rem;
 }
 
+.projeto-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  color: var(--primary-);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.projeto-link:hover {
+  color: var(--secondary);
+}
+
 .contatos {
   padding: 6rem 2rem;
 }
